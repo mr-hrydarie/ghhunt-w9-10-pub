@@ -4,6 +4,6 @@
   "private": true,
   "description": "W9-10 security APIs principal matrix fixture",
   "dependencies": {
-    "lodash": "4.17.15"
+    "lodash": "4.18.1"
   }
 }
