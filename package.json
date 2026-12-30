@@ -1,0 +1,9 @@
+{
+  "name": "ghhunt-w9-10-sec",
+  "version": "1.0.0",
+  "private": true,
+  "description": "W9-10 security APIs principal matrix fixture",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}
